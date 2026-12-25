@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Đối chiếu dữ liệu - Tổng hợp tờ khai Thuế GTGT theo Thông tư 89/2026/TT-BTC</title>
+<meta name="claude:search" content="Công cụ kế toán thuế: tải danh sách hóa đơn của Tổng cục Thuế và bảng kê của kế toán (Excel), đối chiếu hóa đơn mua vào và bán ra, rồi tổng hợp lên tờ khai thuế GTGT mẫu 01/GTGT theo Thông tư 89/2026/TT-BTC. Chạy trong trình duyệt, giao diện sáng và tối.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f4f9;--cd:#fff;--tx:#1c2540;--mu:#6b7285;--bd:#dfe3ee;--in:#f1f3f8;--hd:#1d3461;--hf:#fff;--ok:#d2eedd;--wn:#fdf0bd;--er:#fbd7d7;--bl:#dce8fb;--ac:#1d3461;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151d;--cd:#1b2030;--tx:#e6e9f2;--mu:#9aa3ba;--bd:#2d3550;--in:#252c42;--hd:#2a3a66;--ok:#1e4a35;--wn:#574b17;--er:#5a2323;--bl:#223a63;--ac:#8fb0ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#12151d;--cd:#1b2030;--tx:#e6e9f2;--mu:#9aa3ba;--bd:#2d3550;--in:#252c42;--hd:#2a3a66;--ok:#1e4a35;--wn:#574b17;--er:#5a2323;--bl:#223a63;--ac:#8fb0ff;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--tx);font:14px/1.45 system-ui,"Segoe UI",Roboto,Arial,sans-serif;padding:16px 12px 40px}
+.w{max-width:1180px;margin:0 auto}h1{font-size:21px;color:var(--ac);margin:4px 0}h2{font-size:15px;margin:0 0 10px}.mu{color:var(--mu);font-size:12px}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:10px;padding:14px;margin:14px 0}
+.g{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.g2{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+label.f{display:block;font-size:12px;color:var(--mu)}input,select{width:100%;font:inherit;color:var(--tx);background:var(--in);border:1px solid var(--bd);border-radius:7px;padding:7px 9px;margin-top:3px}
+.zone{display:block;border:2px dashed var(--bd);border-radius:10px;padding:16px 10px;text-align:center;cursor:pointer;min-height:78px}.zone.ok{background:var(--ok);border:2px dashed var(--ac)}.zone b{display:block}.zone span{color:var(--mu);font-size:13px}.zone.ok span{color:var(--tx)}
+.bn{border-radius:8px;padding:11px 13px;font-weight:600;margin:12px 0}.bn.ok{background:var(--ok)}.bn.wn{background:var(--wn)}.bn.er{background:var(--er)}.bn.bl{background:var(--bl)}
+.blk{border-left:4px solid #d33;background:var(--er);border-radius:6px;padding:9px 12px;margin:8px 0}.blk ul{margin:6px 0 0;padding-left:18px}.blk li{margin:4px 0}
+button{font:inherit;color:var(--tx);background:var(--cd);border:1px solid var(--bd);border-radius:7px;padding:5px 10px;cursor:pointer}button.p{background:var(--ac);color:var(--bg);border-color:var(--ac)}button.s{font-size:12px;padding:2px 8px;margin-left:6px}
+.st{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin:10px 0}.st div{border:1px solid var(--bd);border-radius:9px;padding:9px 11px}.st b{font-size:20px;display:block}.st span{color:var(--mu);font-size:12px}
+.sc{overflow-x:auto;max-width:100%}table{border-collapse:collapse;width:100%;min-width:640px}th{background:var(--hd);color:var(--hf);text-align:left;padding:7px 8px;font-size:12px}td{padding:6px 8px;border-bottom:1px solid var(--bd);vertical-align:top}.r{text-align:right;white-space:nowrap}
+.ch{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.ch button{border-radius:16px}.ch button.on{border:2px solid var(--ac);font-weight:700}
+.s-K{background:var(--ok)}.s-W{background:var(--wn)}.s-E{background:var(--er)}
+.tk td.n{width:210px}.tk input{text-align:right;margin:0}.tk small{display:block;color:var(--mu);font-size:10px;text-align:right}.tk .c{font-weight:700;text-align:right;white-space:nowrap}.tk td:first-child{width:46px}
+.tk{min-width:560px}ul.nt{margin:4px 0;padding-left:20px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+</style></head><body><div class="w">
+<h1>Đối chiếu dữ liệu - Tổng hợp tờ khai Thuế GTGT theo Thông tư 89/2026/TT-BTC</h1>
+<p class="mu">Đối chiếu Danh sách hóa đơn (Tổng cục Thuế) với Bảng kê (kế toán) cho hóa đơn mua vào và bán ra, rồi tổng hợp lên tờ khai 01/GTGT. Dữ liệu xử lý ngay trong trình duyệt, không tải lên máy chủ.</p>
+<section class="card" id="par"><h2>Tham số</h2>
+<div class="g"><label class="f">Kỳ kê khai<select id="kk"><option value="m">Tháng</option><option value="q">Quý</option><option value="y">Năm</option></select></label>
+<label class="f" id="kvw">Chọn kỳ<select id="kv"></select></label>
+<label class="f">Năm<input id="ky" type="number" value="2026"></label></div>
+<p class="mu" id="kh"></p>
+<div class="g"><label class="f">MST công ty<input id="mst" inputmode="numeric"></label>
+<label class="f">Dung sai làm tròn (đồng)<input id="tol" value="1" inputmode="numeric"></label>
+<label class="f">Ngưỡng giá trị xe ô tô, chưa thuế (đồng)<input id="thr" value="1.600.000.000" inputmode="numeric"><span class="mu" id="thn"></span></label>
+<label class="f">Trạng thái hóa đơn hợp lệ<input id="stt" value="Hóa đơn mới"></label></div></section>
+<section class="card" id="s-in"></section><section class="card" id="s-out"></section>
+<section class="card" id="tk"></section>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),pad=n=>String(n).padStart(2,'0');
+const fmt=n=>n==null||isNaN(n)?'':(n<0?'-':'')+String(Math.round(Math.abs(n))).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const num=v=>{if(v==null||v==='')return null;if(typeof v==='number')return v;const s=String(v).trim();if(!/\d/.test(s))return null;return(/^[-(]/.test(s)?-1:1)*Number(s.replace(/\D/g,''))};
+const L=s=>String(s??'').toLowerCase().replace(/\s+/g,' ').trim(),nSo=v=>String(v??'').trim().replace(/^0+(?=.)/,''),mm=v=>String(v??'').replace(/\s/g,''),mb=v=>mm(v).replace(/-\d{1,3}$/,''),disp=d=>d?d.split('-').reverse().join('/'):'';
+function dt(v){if(v==null||v==='')return null;if(v instanceof Date){const d=new Date(v.getTime()+432e5);return d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)+'-'+pad(d.getUTCDate())}
+ if(typeof v==='number'){const d=new Date(Math.round((v-25569)*864e5));return d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)+'-'+pad(d.getUTCDate())}
+ let s=String(v),m=s.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/);if(m)return m[3]+'-'+pad(m[2])+'-'+pad(m[1]);m=s.match(/(\d{4})-(\d{2})-(\d{2})/);return m?m[0]:null}
+const getMst=v=>{const m=String(v??'').match(/\b\d{10}(?:-\d{1,3})?\b|\b\d{12}\b/);return m?m[0]:''};
+const parseTs=v=>{const s=L(v);if(/kct|không chịu thuế/.test(s))return'KCT';if(/kkknt|không kê khai/.test(s))return'KKKNT';const m=s.match(/(\d+(?:[.,]\d+)?)/);return m?+m[1].replace(',','.'):null};
+const st={in:{tax:[],led:[]},out:{tax:[],led:[]}},vw={in:{f:'Tất cả',q:''},out:{f:'Tất cả',q:''}},res={},err={},tkHead={},AUTO=['23','24','25','26','29','30','31','32','33','32a'];
+let ov={},ign=false,inclK=false,userPer=false,pk='m';
+// ---------- tham số ----------
+function fillKV(){const k=$('#kk').value,s=$('#kv'),c=s.value;s.innerHTML=k==='y'?'<option value="1">-</option>':Array.from({length:k==='m'?12:4},(_,i)=>`<option value="${i+1}">${k==='m'?'Tháng':'Quý'} ${i+1}</option>`).join('');if(c&&+c<=s.options.length)s.value=c;$('#kvw').style.display=k==='y'?'none':'';
+ $('#kh').textContent=k==='m'?'Kỳ tháng: thêm dữ liệu của tháng đã chọn (tối đa 3 file mỗi ô).':k==='q'?'Kỳ quý: thêm dữ liệu của 1 đến 3 tháng trong quý (mỗi tháng một file, tối đa 3 file mỗi ô).':'Kỳ năm: thêm dữ liệu của 1 đến 12 tháng (mỗi tháng một file, tối đa 12 file mỗi ô).'}
+function P(){const k=$('#kk').value,v=+$('#kv').value||1,y=+$('#ky').value||2026;let a,b;if(k==='m')a=b=y+'-'+pad(v);else if(k==='q'){a=y+'-'+pad(v*3-2);b=y+'-'+pad(v*3)}else{a=y+'-01';b=y+'-12'}
+ return{k,v,y,pa:a,pb:b,mst:mb($('#mst').value),tol:num($('#tol').value)||0,thr:num($('#thr').value)||0,ok:L($('#stt').value),max:k==='y'?12:3,label:k==='m'?`tháng ${v}/${y}`:k==='q'?`quý ${v}/${y}`:`năm ${y}`}}
+function sugg(ms){ms=[...new Set(ms)].sort();const y=+ms[0].slice(0,4),mo=ms.map(m=>+m.slice(5));if(ms.length===1)return{k:'m',v:mo[0],y};if(ms.every(m=>+m.slice(0,4)===y)&&new Set(mo.map(x=>Math.ceil(x/3))).size===1)return{k:'q',v:Math.ceil(mo[0]/3),y};return{k:'y',v:1,y}}
+const sl=s=>s.k==='m'?`tháng ${s.v}/${s.y}`:s.k==='q'?`quý ${s.v}/${s.y}`:`năm ${s.y}`,sv=s=>[s.k,s.v,s.y].join('|');
+function setPer(k,v,y){pk=k;$('#kk').value=k;fillKV();$('#kv').value=v;$('#ky').value=y;$('#thn').textContent=''}
+const mRange=(a,b)=>{const o=[];let[y,m]=a.split('-').map(Number);const[y2,m2]=b.split('-').map(Number);while(y<y2||(y===y2&&m<=m2)){o.push(y+'-'+pad(m));if(++m>12){m=1;y++}}return o};
+function perOf(rows){for(let i=0;i<Math.min(rows.length,8);i++)for(const c of rows[i]||[]){if(typeof c!=='string')continue;let m=c.match(/(\d{1,2})\/(\d{1,2})\/(\d{4})\D+(\d{1,2})\/(\d{1,2})\/(\d{4})/);if(m)return{a:m[3]+'-'+pad(m[2]),b:m[6]+'-'+pad(m[5]),t:c.trim()};m=c.match(/tháng\s*(\d{1,2})\D+(\d{4})/i);if(m)return{a:m[2]+'-'+pad(m[1]),b:m[2]+'-'+pad(m[1]),t:c.trim()};m=c.match(/quý\s*(\d)\D+(\d{4})/i);if(m){const q=+m[1];return{a:m[2]+'-'+pad(q*3-2),b:m[2]+'-'+pad(q*3),t:c.trim()}}}return null}
+// ---------- đọc file ----------
+function parseTax(rows,side){const hi=rows.findIndex((r,i)=>i<40&&r&&r.some(c=>L(c)==='số hóa đơn')&&r.some(c=>/^tổng tiền thanh toán/.test(L(c))));if(hi<0)return null;
+ const H=rows[hi].map(L),f=re=>H.findIndex(h=>re.test(h)),pm=side==='in'?'bán':'mua',cm=side==='in'?'mua':'bán';
+ const c={so:f(/^số hóa đơn$/),ngay:f(/^ngày lập/),pm:f(new RegExp('^mst người '+pm)),pn:f(new RegExp('^tên người '+pm)),cm:f(new RegExp('^mst người '+cm)),cn:f(new RegExp('^tên người '+cm)),ct:f(/^tổng tiền chưa thuế/),th:f(/^tổng tiền thuế/),tt:f(/^tổng tiền thanh toán/),st:f(/^trạng thái hóa đơn/)};
+ const g=(r,k)=>c[k]>=0?r[c[k]]:null,inv=[];
+ for(let i=hi+1;i<rows.length;i++){const r=rows[i];if(!r)continue;const so=nSo(g(r,'so')),ngay=dt(g(r,'ngay')),tt=num(g(r,'tt'));if(!so||!ngay||tt==null)continue;
+  const ct=num(g(r,'ct')),th=num(g(r,'th'));inv.push({so,ngay,mst:mm(g(r,'pm')),mb:mb(g(r,'pm')),ten:String(g(r,'pn')??''),cm:mb(g(r,'cm')),cn:String(g(r,'cn')??''),ct,th,tt,sp:ct!=null&&th!=null,st:String(g(r,'st')??'').trim()});inv[inv.length-1].k=inv[inv.length-1].mb+'|'+so}
+ return inv.length?{inv}:null}
+function parseLed(rows,side){const hi=rows.findIndex((r,i)=>i<40&&r&&r.some(c=>/^số hóa đơn/.test(L(c)))&&r.some(c=>/^ngày/.test(L(c)))&&!r.some(c=>/^tổng tiền thanh toán/.test(L(c))));if(hi<0)return null;
+ const H=rows[hi].map(L),c={},R=[['stt',/^stt/],['so',/^số hóa đơn/],['ngay',/^ngày/],['tk',/tài khoản thuế|^tk thuế/],['ts',/thuế suất/],['mst',/mã số thuế|mst/],['tg',/^thuế gtgt|^tiền thuế|^thuế$/],['gt',/chưa.*thuế|doanh số|doanh thu|^giá trị/],['ten',/^tên/],['mh',/mặt hàng|diễn giải/]];
+ H.forEach((h,i)=>{for(const[k,re]of R)if(c[k]==null&&re.test(h)){c[k]=i;break}});if(c.so==null||c.ngay==null||c.gt==null)return null;
+ const lines=[];let total=null;
+ for(let i=hi+1;i<rows.length;i++){const r=rows[i];if(!r)continue;
+  if(r.some(x=>typeof x==='string'&&/^tổng cộng/i.test(x.trim()))){total={gt:num(r[c.gt]),tg:c.tg!=null?num(r[c.tg]):null};continue}
+  const so=nSo(r[c.so]),ngay=dt(r[c.ngay]);if(!so||!ngay)continue;
+  const raw=c.mst!=null?r[c.mst]:'',m=getMst(raw),ten=c.ten!=null?String(r[c.ten]??''):String(raw??'').replace(m,'').replace(/[-–|,()]+/g,' ').trim();
+  lines.push({stt:c.stt!=null?num(r[c.stt]):null,so,ngay,mst:m,mb:mb(m),rawm:String(raw??'').trim(),ten,mh:c.mh!=null?String(r[c.mh]??''):'',gt:num(r[c.gt])||0,tg:c.tg!=null?num(r[c.tg])||0:0,ts:c.ts!=null?parseTs(r[c.ts]):null,tk:c.tk!=null?String(r[c.tk]??'').trim():null,row:i+1})}
+ return lines.length?{lines,total}:null}
+// ---------- phân tích ----------
+function analyze(side){const p=P(),tol=p.tol,S=st[side],R={side,blocks:[],warns:[],rows:[],cnt:{},T:null,both:false};
+ const tax=[],lines=[],pe=[];
+ for(const g of['tax','led'])S[g].forEach(f=>f.parts.forEach(x=>{if(x.per&&(x.per.a<p.pa||x.per.b>p.pb))pe.push({f:f.name,s:x.sheet,t:x.per.t,sg:sugg(mRange(x.per.a,x.per.b))});
+  if(g==='tax')x.inv.forEach(i=>tax.push({...i,file:f.name,sheet:x.sheet}));else{x.lines.forEach(l=>lines.push({...l,file:f.name,sheet:x.sheet}));
+   if(x.total){const a=x.lines.reduce((s,l)=>s+l.gt,0),b=x.lines.reduce((s,l)=>s+l.tg,0);if(Math.abs(a-x.total.gt)>tol||(x.total.tg!=null&&Math.abs(b-x.total.tg)>tol))R.warns.push(`Dòng "Tổng cộng" trong ${f.name} khác tổng tính lại: chưa thuế ${fmt(x.total.gt)} so với ${fmt(a)}; thuế ${fmt(x.total.tg)} so với ${fmt(b)}.`)}}}));
+ R.has={tax:tax.length>0,led:lines.length>0};R.both=R.has.tax&&R.has.led;
+ const blk=(title,why,fix,items)=>R.blocks.push({title,why,fix,items:items||[]});
+ if(pe.length){const seen=new Set();blk('Dữ liệu nằm ngoài kỳ đã chọn',`Kỳ đang chọn là ${p.label}.`,'Đổi kỳ cho đúng với file, hoặc bỏ file không thuộc kỳ.',pe.filter(x=>!seen.has(x.f+x.s)&&seen.add(x.f+x.s)).slice(0,5).map(x=>({t:`File ${x.f}, sheet ${x.s}: kỳ ghi trong file là "${x.t}", kỳ đang chọn là ${p.label}.`,set:sv(x.sg),sl:sl(x.sg)})))}
+ else{const out=[...tax.map(i=>({d:i.ngay,f:i.file,w:'HĐ '+i.so})),...lines.map(l=>({d:l.ngay,f:l.file,w:'HĐ '+l.so}))].filter(x=>x.d.slice(0,7)<p.pa||x.d.slice(0,7)>p.pb);
+  if(out.length){const sg=sugg([...tax.map(i=>i.ngay.slice(0,7)),...lines.map(l=>l.ngay.slice(0,7))]);blk('Có hóa đơn nằm ngoài kỳ đã chọn',`Kỳ đang chọn là ${p.label}; có ${out.length} dòng/hóa đơn ngày lập ngoài kỳ.`,'Đổi kỳ cho phù hợp hoặc kiểm tra lại file đã tải.',[...out.slice(0,5).map(x=>({t:`${x.w} (${disp(x.d)}) trong file ${x.f}`})),{t:'Gợi ý kỳ theo dữ liệu đã tải:',set:sv(sg),sl:sl(sg)}])}}
+ // gộp hóa đơn
+ const Tm=new Map(),G=new Map();
+ for(const t of tax){if(Tm.has(t.k)){R.warns.push(`Trùng MST + số hóa đơn trên thuế: ${t.so} (${t.ten}), chỉ lấy dòng đầu.`);continue}Tm.set(t.k,t);
+  if(t.st&&L(t.st)!==p.ok)R.warns.push(`HĐ ${t.so}: trạng thái "${t.st}" khác "${$('#stt').value}".`);
+  if(p.mst&&t.cm&&t.cm!==p.mst)R.warns.push(`HĐ ${t.so}: thuộc MST ${t.cm}, khác MST công ty ${p.mst}.`)}
+ let carLines=0;
+ for(const l of lines){const k=l.mb+'|'+l.so;let g=G.get(k);if(!g)G.set(k,g={k,so:l.so,ngay:l.ngay,mb:l.mb,mst:l.mst,ten:l.ten,gt:0,tg:0,n:0,file:l.file,car:0,rate:10});
+  g.gt+=l.gt;g.tg+=l.tg;g.n++;if(/ô\s*tô/i.test(l.mh)){carLines++;g.car+=l.gt;g.rate=typeof l.ts==='number'?l.ts:(l.gt?Math.round(l.tg/l.gt*100):10)}}
+ G.forEach(g=>g.tt=g.gt+g.tg);
+ const Ta=[...Tm.values()],pairs=[],used=new Set();
+ for(const t of Ta){const g=G.get(t.k);if(g){pairs.push([t,g,0]);used.add(g.k);t.p=1}}
+ const tu=Ta.filter(t=>!t.p),gu=[...G.values()].filter(g=>!used.has(g.k));
+ for(const t of tu){const c=gu.filter(g=>g.so===t.so&&g.ngay===t.ngay&&Math.abs(g.tt-t.tt)<=tol&&!used.has(g.k));
+  if(c.length===1&&tu.filter(u=>u.so===t.so&&u.ngay===t.ngay&&Math.abs(u.tt-c[0].tt)<=tol).length===1){pairs.push([t,c[0],1]);used.add(c[0].k);t.p=1}}
+ const rows=R.rows,mk=(s,o)=>rows.push({s,...o});
+ for(const[t,g,lv]of pairs){let s='Khớp';if(Math.abs(g.tt-t.tt)>tol||(t.sp&&(Math.abs(g.gt-t.ct)>tol||Math.abs(g.tg-t.th)>tol)))s='Lệch số tiền';else if(lv)s='Lệch MST người bán';else if(t.ngay!==g.ngay)s='Lệch ngày';
+  mk(s,{so:t.so,ngay:t.ngay===g.ngay?disp(t.ngay):disp(t.ngay)+' / '+disp(g.ngay),ten:t.ten,mst:t.mst,src:t.sheet,a:t.tt,b:g.tt,w:lv?`MST trên thuế ${t.mst}, trong sổ ${g.mst}`:'',t,g})}
+ for(const t of Ta.filter(t=>!t.p))mk('Chỉ có trên thuế',{so:t.so,ngay:disp(t.ngay),ten:t.ten,mst:t.mst,src:t.sheet,a:t.tt,b:null,w:Math.abs(t.tt)<=tol?'Giá trị 0: bỏ qua, chỉ ghi chú':'',t});
+ G.forEach(g=>{if(!used.has(g.k))mk('Chỉ có trong sổ',{so:g.so,ngay:disp(g.ngay),ten:g.ten,mst:g.mst,src:'Sổ',a:null,b:g.tt,w:Math.abs(g.tt)<=tol?'Giá trị 0: bỏ qua, chỉ ghi chú':'',g})});
+ for(const r of rows){R.cnt[r.s]=(R.cnt[r.s]||0)+1}
+ const by=s=>rows.filter(r=>r.s===s),inv=r=>({t:`HĐ ${r.so} – ${r.ten||'?'}: thuế ${r.a==null?'không có':fmt(r.a)} đ, sổ ${r.b==null?'không có':fmt(r.b)} đ`,so:r.so}),top=a=>a.slice(0,5).map(inv),more=a=>a.length>5?` (và ${a.length-5} hóa đơn khác)`:'';
+ if(R.both){
+  const ls=by('Lệch số tiền');if(ls.length)blk(`Hóa đơn lệch số tiền (${ls.length})`,'Tổng thanh toán (hoặc chưa thuế, thuế GTGT) trên thuế khác bảng kê.'+more(ls),'Mở hóa đơn gốc, sửa lại số tiền trong phần mềm kế toán rồi tải lại bảng kê.',top(ls));
+  const ot=by('Chỉ có trên thuế').filter(r=>Math.abs(r.a)>tol);if(ot.length)blk(`Hóa đơn chỉ có trên thuế, giá trị khác 0 (${ot.length})`,'Hóa đơn có trên hệ thống thuế nhưng chưa có trong bảng kê (hoặc nhập sai số hóa đơn/MST).'+more(ot),'Nhập hóa đơn vào kế toán, hoặc sửa số hóa đơn/MST trong bảng kê rồi tải lại.',top(ot));
+  const os=by('Chỉ có trong sổ').filter(r=>Math.abs(r.b)>tol);if(os.length)blk(`Hóa đơn chỉ có trong sổ, giá trị khác 0 (${os.length})`,'Bảng kê có hóa đơn mà danh sách thuế không có (sai số/MST/ngày, hoặc hóa đơn chưa lên hệ thống thuế).'+more(os),'Kiểm tra lại số hóa đơn, MST người bán; hoặc tải thêm file thuế còn thiếu.',top(os));
+  const sm=(a,f)=>a.reduce((s,x)=>s+(f(x)||0),0),n=Math.max(1,Ta.length),T={ct:[sm(Ta,t=>t.sp?t.ct:0),sm([...G.values()],g=>g.gt)],th:[sm(Ta,t=>t.sp?t.th:0),sm([...G.values()],g=>g.tg)],tt:[sm(Ta,t=>t.tt),sm([...G.values()],g=>g.tt)]};
+  T.ex=sm(Ta.filter(t=>!t.sp),t=>t.tt);T.un=T.ct[1]-T.ct[0]-T.ex;R.T=T;
+  if(Math.abs(T.th[1]-T.th[0])>tol*n)blk('Tổng thuế GTGT hai bên lệch',`Danh sách thuế ${fmt(T.th[0])} đ, bảng kê ${fmt(T.th[1])} đ (chênh ${fmt(T.th[1]-T.th[0])} đ).`,'Xử lý các hóa đơn lệch/thiếu nêu trên.');
+  if(Math.abs(T.tt[1]-T.tt[0])>tol*n)blk('Tổng thanh toán hai bên lệch',`Danh sách thuế ${fmt(T.tt[0])} đ, bảng kê ${fmt(T.tt[1])} đ (chênh ${fmt(T.tt[1]-T.tt[0])} đ).`,'Xử lý các hóa đơn lệch/thiếu nêu trên.');
+  if(Math.abs(T.un)>tol*n)blk('Chênh lệch chưa thuế chưa được giải thích',`Chênh ${fmt(T.ct[1]-T.ct[0])} đ; phần giải thích hợp lệ (hóa đơn thuế không tách thuế) là ${fmt(T.ex)} đ; còn lại ${fmt(T.un)} đ.`,'Kiểm tra giá trị chưa thuế trong bảng kê của các hóa đơn có thuế GTGT.')}
+ // cảnh báo
+ const z=rows.filter(r=>(r.s==='Chỉ có trên thuế'||r.s==='Chỉ có trong sổ')&&Math.abs(r.a??r.b)<=tol);if(z.length)R.warns.push(`${z.length} hóa đơn chỉ có một bên nhưng giá trị 0 (bỏ qua)`);
+ for(const[s,t]of[['Lệch MST người bán','lệch MST người bán'],['Lệch ngày','lệch ngày']]){const a=by(s);if(a.length)R.warns.push(`${a.length} hóa đơn ${t}: ${a.slice(0,5).map(r=>r.so).join(', ')}${a.length>5?'…':''}`)}
+ if(side==='in'&&carLines)R.warns.push(`Xe ô tô: ${carLines} dòng bảng kê`);
+ let ex=0;G.forEach(g=>{if(g.car>p.thr){const e=Math.round((g.car-p.thr)*g.rate/100);ex+=e;R.warns.push(`Xe ô tô vượt ngưỡng (HĐ ${g.so}): giá trị ${fmt(g.car)} đ, vượt ${fmt(g.car-p.thr)} đ, thuế không được khấu trừ ước tính ${fmt(e)} đ (cần xác nhận)`)}});
+ const nm=new Map(),dp=new Map(),bad=[],rate=[],odd=[],tkw=[];let br=null;
+ for(const l of lines){if(typeof l.ts==='number'&&l.gt&&Math.abs(l.tg-Math.round(l.gt*l.ts/100))>tol)rate.push(l);
+  if(!(l.ts==null?l.tg===0:[0,5,8,10].includes(l.ts)||l.ts==='KCT'||l.ts==='KKKNT'))odd.push(l);
+  if(side==='in'&&l.tk&&!['1331','1332'].includes(l.tk))tkw.push(l);
+  if(l.mb&&!/^(\d{10}|\d{12})$/.test(l.mb))bad.push(l);
+  if(l.mb){const s=nm.get(l.mb)||new Map();s.set(L(l.ten),l.ten);nm.set(l.mb,s)}
+  const kk=[l.mb,l.so,l.mh,l.gt,l.tg].join('|');dp.set(kk,(dp.get(kk)||[]).concat(l))}
+ const ls=(a,t)=>a.length&&R.warns.push(`${t}: ${a.length} dòng (ví dụ HĐ ${a.slice(0,3).map(l=>l.so).join(', ')}; dòng ${a.slice(0,3).map(l=>l.row).join(', ')})`);
+ ls(rate,'Thuế GTGT khác giá trị × thuế suất');ls(odd,'Thuế suất lạ hoặc thiếu');ls(tkw,'Tài khoản thuế khác 1331/1332');ls(bad,'MST sai định dạng');ls([...dp.values()].filter(a=>a.length>1).map(a=>a[1]),'Nghi trùng dòng bảng kê');
+ nm.forEach((s,k)=>{if(s.size>1)R.warns.push(`Cùng MST ${k} nhưng khác tên: ${[...s.values()].slice(0,3).join(' | ')}`)});
+ const sn=lines.filter(l=>l.stt!=null);for(let i=1;i<sn.length;i++)if(sn[i].stt!==sn[i-1].stt+1&&sn[i].file===sn[i-1].file){R.warns.push(`STT không liên tục tại dòng ${sn[i].row} (${sn[i-1].stt} → ${sn[i].stt})`);break}
+ R.n={tax:Ta.length,hd:G.size,dong:lines.length};
+ if(side==='in'&&lines.length){let ct=0,k=0,th=0;for(const l of lines){th+=l.tg;l.ts==='KCT'?k+=l.gt:ct+=l.gt}R.tk={ct,k,th,ex}}
+ if(side==='out'&&lines.length){const m={};R.other=[];for(const l of lines){const key=l.ts;(m[key]=m[key]||{gt:0,tg:0});m[key].gt+=l.gt;m[key].tg+=l.tg}
+  R.tk=m;for(const k in m)if(!['KCT','KKKNT','0','5','10'].includes(k))R.other.push(`Doanh thu thuế suất ${k==='null'?'không xác định':k+'%'}: ${fmt(m[k].gt)} đ, thuế ${fmt(m[k].tg)} đ (mẫu không có dòng riêng, cần bạn xác nhận cách kê khai)`)}
+ R.blocked=R.blocks.length>0;return R}
+// ---------- giao diện đối chiếu ----------
+const FS=['Tất cả','Khớp','Lệch số tiền','Lệch ngày','Lệch MST người bán','Chỉ có trên thuế','Chỉ có trong sổ'];
+function zone(side,g){const p=P(),fs=st[side][g],a=g==='tax'?'Danh sách hóa đơn '+(side==='in'?'mua vào':'bán ra')+' (thuế)':'Bảng kê hóa đơn '+(side==='in'?'mua vào':'bán ra')+' (kế toán)';
+ const cnt=fs.reduce((s,f)=>s+f.parts.reduce((x,y)=>x+(y.inv||y.lines).length,0),0),e=(err[side+g]||[]).map(x=>`<div class="mu" style="color:#d33">${esc(x)}</div>`).join('');
+ return`<div><label class="zone ${fs.length?'ok':''}" data-z="${side}|${g}"><b>${a}</b><span>${fs.length?esc(fs.map(f=>f.name).join(', '))+` (${cnt} ${g==='tax'?'hóa đơn':'dòng'})`:`Kéo thả hoặc bấm chọn, tối đa <i>${p.max}</i> file`}</span><input type="file" multiple accept=".xlsx,.xls,.csv" hidden></label>${fs.length?`<button class="s" data-act="clr" data-v="${side}|${g}">Xóa file</button>`:''}${e}</div>`}
+function banner(R){if(!R.has.tax&&!R.has.led)return'';if(R.blocked)return`<div class="bn er">CHƯA KHỚP SỐ LIỆU: cần xử lý ${R.blocks.length} vấn đề trước khi lập tờ khai</div>`;if(!R.both)return`<div class="bn bl">Chưa đủ dữ liệu 2 bên để đối chiếu: tờ khai vẫn nhập tay được, không bị chặn.</div>`;return R.warns.length?`<div class="bn wn">KHỚP SỐ LIỆU: có ghi chú cảnh báo, không ảnh hưởng chốt tờ khai</div>`:`<div class="bn ok">KHỚP SỐ LIỆU</div>`}
+function secHTML(side){const R=res[side],T=R.T,tt=side==='in'?'MUA VÀO':'BÁN RA';
+ return`<h2>${tt}: nhập dữ liệu (mỗi bên tải tối đa <i>${P().max}</i> file)</h2><div class="g2">${zone(side,'tax')}${zone(side,'led')}</div>${side==='out'&&!R.has.tax&&!R.has.led?'<p class="mu">Tải đủ 2 phần (thuế và kế toán) để đối chiếu. Chưa có dữ liệu thì tờ khai vẫn nhập tay được, không bị chặn.</p>':''}${banner(R)}
+ ${R.blocks.map(b=>`<div class="blk"><b>${esc(b.title)}</b><div>${esc(b.why)} <i>Cách xử lý: ${esc(b.fix)}</i></div>${b.items.length?`<ul>${b.items.map(i=>`<li>${esc(i.t)}${i.so?`<button class="s" data-act="view" data-v="${side}|${esc(i.so)}">Xem hóa đơn này</button>`:''}${i.set?`<button class="s p" data-act="per" data-v="${i.set}">Đặt kỳ = ${i.sl}</button>`:''}</li>`).join('')}</ul>`:''}</div>`).join('')}
+ ${R.warns.length?`<b>Ghi chú cảnh báo:</b><ul class="nt">${R.warns.slice(0,40).map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:''}
+ ${R.has.tax||R.has.led?`<div class="st"><div><b>${R.n.tax}</b><span>Hóa đơn trên thuế</span></div><div><b>${R.n.hd} / ${R.n.dong}</b><span>Hóa đơn / dòng trong bảng kê</span></div>${FS.slice(1).map(s=>`<div><b>${R.cnt[s]||0}</b><span>${s}</span></div>`).join('')}</div>`:''}
+ ${T?`<div class="sc"><table><tr><th></th><th class="r">Danh sách thuế</th><th class="r">Bảng kê kế toán</th><th class="r">Chênh (Sổ − Thuế)</th></tr>${[['Tổng chưa thuế','ct'],['Tổng thuế GTGT','th'],['Tổng thanh toán','tt']].map(([l,k])=>`<tr><td>${l}</td><td class="r">${fmt(T[k][0])}</td><td class="r">${fmt(T[k][1])}</td><td class="r">${fmt(T[k][1]-T[k][0])}</td></tr>`).join('')}</table></div><p class="mu">HĐ thuế không tách thuế (KCT, hộ kinh doanh): ${fmt(T.ex)} đ, giải thích phần chênh chưa thuế. Chênh chưa thuế chưa giải thích: ${fmt(T.un)} đ.</p>`:''}
+ ${R.rows.length?`<h2>Chi tiết từng hóa đơn</h2><div class="ch" id="ch-${side}"></div><div class="row"><input data-q="${side}" placeholder="Tìm theo số HĐ, MST, tên..." style="max-width:320px;margin:0"><button data-act="copy" data-v="${side}">Sao chép bảng (dán vào Excel)</button></div><div class="sc" style="max-height:480px;overflow:auto;margin-top:8px"><table><thead><tr><th>Trạng thái</th><th>Số HĐ</th><th>Ngày (thuế / sổ)</th><th>Đối tác</th><th>MST</th><th>Nguồn</th><th class="r">Tổng thuế</th><th class="r">Tổng sổ</th><th class="r">Chênh</th><th>Cảnh báo</th></tr></thead><tbody id="tb-${side}"></tbody></table></div>`:''}`}
+const cls=s=>s==='Khớp'?'K':s==='Lệch số tiền'?'E':'W';
+function vrows(side){const v=vw[side],q=L(v.q);return res[side].rows.filter(r=>(v.f==='Tất cả'||r.s===v.f)&&(v.x?r.so===v.x:(!q||L([r.so,r.mst,r.ten].join(' ')).includes(q))))}
+function tbl(side){const R=res[side],ch=$('#ch-'+side),tb=$('#tb-'+side);if(!tb)return;const v=vw[side];
+ ch.innerHTML=FS.map(s=>`<button class="${v.f===s?'on':''}" data-act="chip" data-v="${side}|${s}">${s} (${s==='Tất cả'?R.rows.length:R.cnt[s]||0})</button>`).join('');
+ tb.innerHTML=vrows(side).map(r=>`<tr><td class="s-${cls(r.s)}">${r.s}</td><td>${esc(r.so)}</td><td>${r.ngay}</td><td>${esc(r.ten)}</td><td>${esc(r.mst)}</td><td>${esc(r.src)}</td><td class="r">${fmt(r.a)}</td><td class="r">${fmt(r.b)}</td><td class="r">${r.a!=null&&r.b!=null?fmt(r.b-r.a):''}</td><td>${esc(r.w)}</td></tr>`).join('')}
+// ---------- tờ khai ----------
+const DEFS=[['B','Thuế GTGT còn được khấu trừ kỳ trước chuyển sang (= [43] kỳ trước)',null,'22'],['I.1','Giá trị và thuế GTGT của hàng hóa, dịch vụ mua vào','23','24'],['','Trong đó: hàng hóa nhập khẩu','23a','24a'],['I.2','Thuế GTGT của hàng hóa, dịch vụ mua vào được khấu trừ kỳ này',null,'25'],['II.1','HHDV bán ra không chịu thuế GTGT','26',null],['II.2','HHDV bán ra chịu thuế GTGT ([27]=[29]+[30]+[32]+[32a]-[32b]; [28]=[31]+[33])','27','28'],['a','Thuế suất 0%','29',null],['b','Thuế suất 5%','30','31'],['c','Thuế suất 10%','32','33'],['d','Không kê khai tính nộp thuế','32a',null],['e','Không tính vào giá tính thuế GTGT','32b',null],['II.3','HHDV bán ra không thuộc phạm vi điều chỉnh của pháp luật thuế GTGT','34a',null],['II.4','Tổng doanh thu và thuế GTGT bán ra ([34]=[26]+[27]+[34a]; [35]=[28])','34','35'],['III','Thuế GTGT phát sinh trong kỳ ([36]=[35]-[25])',null,'36'],['IV.1','Điều chỉnh giảm',null,'37'],['IV.2','Điều chỉnh tăng',null,'38'],['V','Thuế GTGT nhận bàn giao được khấu trừ trong kỳ',null,'39a'],['VI.1','Thuế GTGT phải nộp của hoạt động SXKD trong kỳ [40a]=([36]-[22]+[37]-[38]-[39a]) ≥ 0',null,'40a'],['VI.2','Thuế GTGT mua vào của dự án đầu tư được bù trừ ([40b]≤[40a])',null,'40b'],['VI.3','Thuế GTGT còn phải nộp trong kỳ ([40]=[40a]-[40b])',null,'40'],['VI.4','Thuế GTGT chưa khấu trừ hết kỳ này [41]=([36]-[22]+[37]-[38]-[39a]) ≤ 0',null,'41'],['4.1','Thuế GTGT đề nghị hoàn ([42] ≤ [41])',null,'42'],['4.2','Thuế GTGT còn được khấu trừ chuyển kỳ sau ([43]=[41]-[42])',null,'43']];
+const CALC=new Set(['27','28','34','35','36','40a','40','41','43']);
+function autoV(){const a={},i=res.in?.tk,o=res.out?.tk;if(i){a['23']=i.ct+(inclK?i.k:0);a['24']=i.th;a['25']=i.th-i.ex}
+ if(o){const g=k=>o[k]?.gt||0,t=k=>o[k]?.tg||0;a['26']=g('KCT');a['29']=g(0);a['30']=g(5);a['31']=t(5);a['32']=g(10);a['33']=t(10);a['32a']=g('KKKNT')}return a}
+function vals(){const a=autoV(),v={},x=id=>CALC.has(id)?0:(ov[id]??a[id]??0);for(const[,,g,t]of DEFS)for(const id of[g,t])if(id&&!CALC.has(id))v[id]=x(id);
+ v['27']=v['29']+v['30']+v['32']+v['32a']-v['32b'];v['28']=v['31']+v['33'];v['34']=v['26']+v['27']+v['34a'];v['35']=v['28'];v['36']=v['35']-v['25'];
+ const X=v['36']-v['22']+v['37']-v['38']-v['39a'];v['40a']=Math.max(X,0);v['40']=v['40a']-v['40b'];v['41']=Math.max(-X,0);v['43']=v['41']-v['42'];return{v,a}}
+function cell(id,V,A){if(!id)return'';if(CALC.has(id))return`<span class="c" data-c="${id}"><small>[${id}]</small>${fmt(V[id])}</span>`;return`<small>[${id}]</small><input class="n" data-id="${id}" value="${V[id]?fmt(V[id]):''}" inputmode="numeric" placeholder="${A[id]!=null?'tự động':''}">`}
+function tkWarn(V){const w=[];if(V['25']>V['24'])w.push('[25] lớn hơn [24]');if(V['40b']>V['40a'])w.push('[40b] lớn hơn [40a]');if(V['42']>V['41'])w.push('[42] lớn hơn [41]');return w}
+function tkHTML(){const{v,a}=vals(),R=[res.in,res.out],bl=R.filter(r=>r.blocked),p=P();let h=`<h2>Tổng hợp tờ khai 01/GTGT (mẫu theo Thông tư 89/2026/TT-BTC, dùng từ kỳ tháng 10/2026)</h2>`;
+ if(bl.length&&!ign){return h+`<div class="bn er">Chưa lập được tờ khai: còn lỗi đối chiếu cần xử lý.</div>`+bl.map(r=>`<div class="blk"><b>${r.side==='in'?'MUA VÀO':'BÁN RA'}</b><ul>${r.blocks.map(b=>`<li>${esc(b.title)}</li>`).join('')}</ul></div>`).join('')+`<button data-act="ign" title="Nếu bạn chắc chắn lỗi không ảnh hưởng số liệu">Bỏ qua</button> <span class="mu">Nếu bạn chắc chắn lỗi không ảnh hưởng số liệu</span>`}
+ h+=bl.length?`<div class="bn wn">Đã bỏ qua kiểm tra: ${bl.flatMap(r=>r.blocks.map(b=>(r.side==='in'?'Mua vào: ':'Bán ra: ')+b.title)).map(esc).join('; ')}. <button data-act="unign">Bật lại kiểm tra</button></div>`:`<div class="bn ${R.some(r=>r.both)?'ok':'bl'}">${R.some(r=>r.both)?'Số liệu đã khớp. Phần có dữ liệu đã điền sẵn; phần còn lại bạn nhập tay.':'Phần có dữ liệu đã điền sẵn; phần còn lại bạn nhập tay.'}</div>`;
+ const wn=[...res.in.warns.slice(0,6).map(x=>'MUA VÀO: '+x),...res.out.warns.slice(0,6).map(x=>'BÁN RA: '+x),...(res.out.other||[]),...tkWarn(v).map(x=>'Cảnh báo tờ khai: '+x)];
+ if(wn.length)h+=`<p class="mu" id="tkw">Ghi chú cảnh báo (không chặn): ${esc(wn.join('; '))}</p>`;
+ const t=n=>tkHead[n]??'';
+ h+=`<div class="g"><label class="f">[01a] Hoạt động<select data-h="a"><option>Hoạt động sản xuất kinh doanh thông thường</option><option>Hoạt động sản xuất kinh doanh khác</option></select></label><label class="f">[04] Tên người nộp thuế<input data-h="name" value="${esc(t('name'))}"></label><label class="f">[05] Mã số thuế<input value="${esc(p.mst)}" disabled></label><label class="f">[03] Bổ sung lần thứ (để trống nếu lần đầu)<input data-h="bs" value="${esc(t('bs'))}"></label><label class="f">[06] Đơn vị làm thủ tục thuế (nếu có)<input data-h="dv" value="${esc(t('dv'))}"></label><label class="f">[07] MST đơn vị đó<input data-h="dvm" value="${esc(t('dvm'))}"></label></div>`;
+ if(res.in.tk?.k)h+=`<p><label><input type="checkbox" data-act="kct" ${inclK?'checked':''} style="width:auto;margin-right:6px">Tính cả hóa đơn mua vào KCT (không có thuế GTGT) vào [23]: ${fmt(res.in.tk.k)} đ. Mặc định không tính, cần bạn xác nhận.</label></p>`;
+ h+=`<div class="sc"><table class="tk"><tr><th>STT</th><th>Chỉ tiêu</th><th class="r">Giá trị HHDV (chưa thuế)</th><th class="r">Thuế GTGT</th></tr>${DEFS.map(d=>`<tr><td>${d[0]}</td><td>${esc(d[1])}</td><td class="n">${cell(d[2],v,a)}</td><td class="n">${cell(d[3],v,a)}</td></tr>`).join('')}</table></div>`;
+ const i=res.in.tk;h+=`<p class="mu" id="tkn">Mua vào: [23], [24] lấy từ bảng kê${i?` (${fmt(autoV()['23'])} đ và ${fmt(i.th)} đ)`:''}. [25] = [24] trừ thuế không được khấu trừ ước tính của xe ô tô vượt ngưỡng${i?` ${fmt(i.ex)} đ`:''} (ngưỡng ${fmt(p.thr)} đ; thuế được khấu trừ tối đa ${fmt(p.thr/10)} đ; cần xác nhận). Hóa đơn mua cho dự án đầu tư đã khai ở tờ khai 02/GTGT phải loại khỏi [23], [24]. [22] lấy từ [43] kỳ trước. Ô có chữ [..] cho phép sửa tay; ô tự động quay lại giá trị tự động khi bạn xóa trống.</p><button class="p" data-act="dl">Tải file mẫu 01/GTGT (.xlsx)</button> <span class="mu" id="dlm"></span>`;return h}
+function renderTK(){const f=document.activeElement;
+ const keep=f&&f.closest&&f.closest('#tk')&&f.dataset&&(f.dataset.id||f.dataset.h);if(keep){updTK();return}$('#tk').innerHTML=tkHTML()}
+function updTK(){const{v,a}=vals();document.querySelectorAll('#tk [data-c]').forEach(e=>e.lastChild.textContent=fmt(v[e.dataset.c]));document.querySelectorAll('#tk input[data-id]').forEach(e=>{if(e!==document.activeElement){e.value=v[e.dataset.id]?fmt(v[e.dataset.id]):'';e.placeholder=a[e.dataset.id]!=null?'tự động':''}})}
+async function dl(){const p=P(),{v}=vals(),rows=[['Tờ khai thuế GTGT mẫu 01/GTGT (Thông tư 89/2026/TT-BTC)'],['Kỳ tính thuế',p.label],['[04] Tên người nộp thuế',tkHead.name||''],['[05] Mã số thuế',p.mst],[],['STT','Chỉ tiêu','Mã chỉ tiêu','Giá trị HHDV (chưa thuế)','Thuế GTGT']];
+ DEFS.forEach(d=>rows.push([d[0],d[1],[d[2],d[3]].filter(Boolean).map(x=>'['+x+']').join(' / '),d[2]?v[d[2]]:'',d[3]?v[d[3]]:'']));
+ const wb=XLSX.utils.book_new(),ws=XLSX.utils.aoa_to_sheet(rows);ws['!cols']=[{wch:6},{wch:80},{wch:14},{wch:24},{wch:20}];XLSX.utils.book_append_sheet(wb,ws,'01-GTGT');
+ const data=XLSX.write(wb,{bookType:'xlsx',type:'array'}),m=$('#dlm'),name=`01-GTGT-${p.k==='m'?'T'+p.v:p.k==='q'?'Q'+p.v:'Nam'}-${p.y}.xlsx`;
+ try{const d=await window.claude?.use?.('downloads');if(d){await d.save({filename:name,data:new Blob([data],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})});m.textContent='Đã gửi file.';return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data]));a.download=name;a.click();m.textContent='Đã tải file.'}catch(e){m.textContent='Không lưu được file ('+(e.code||e.message)+').'}}
+// ---------- điều phối ----------
+function recalc(){$('#thn').textContent='Thuế được khấu trừ tối đa tương ứng (10%): '+fmt(P().thr/10)+' đ (cần xác nhận)';res.in=analyze('in');res.out=analyze('out');for(const s of['in','out']){$('#s-'+s).innerHTML=secHTML(s);tbl(s)}renderTK()}
+function hasData(){return['in','out'].some(s=>st[s].tax.length||st[s].led.length)}
+async function addFiles(side,g,fl){const p=P(),S=st[side][g],z=err[side+g]=[],first=!hasData();fl=[...fl];
+ for(const f of fl){if(!S.some(x=>x.name===f.name)&&S.length>=p.max){z.push(`Kỳ ${p.label} chỉ nhận tối đa ${p.max} file mỗi ô: bỏ qua "${f.name}".`);continue}
+  try{const wb=XLSX.read(await f.arrayBuffer(),{type:'array',cellDates:true}),parts=[];
+   for(const sn of wb.SheetNames){const rows=XLSX.utils.sheet_to_json(wb.Sheets[sn],{header:1,raw:true,defval:null}),r=g==='tax'?parseTax(rows,side):parseLed(rows,side);if(r)parts.push({sheet:sn,per:perOf(rows),...r})}
+   if(!parts.length){z.push(`File "${f.name}": không tìm thấy dòng tiêu đề phù hợp (cần các cột Số hóa đơn, Ngày, Tổng tiền/Giá trị chưa thuế...). Kiểm tra đã tải đúng ô ${g==='tax'?'danh sách thuế':'bảng kê'} chưa.`);continue}
+   const i=S.findIndex(x=>x.name===f.name);i>=0?S[i]={name:f.name,parts}:S.push({name:f.name,parts})}catch(e){z.push(`File "${f.name}": không đọc được (${e.message}).`)}}
+ document.activeElement?.blur?.();ign=false;AUTO.forEach(k=>delete ov[k]);
+ if(!$('#mst').value){const t=st[side].tax[0]?.parts[0]?.inv[0];if(t&&t.cm)$('#mst').value=t.cm}
+ if(!tkHead.name){const t=st[side].tax[0]?.parts[0]?.inv[0];if(t&&t.cn)tkHead.name=t.cn}
+ if(first&&!userPer){const ms=[];for(const s of['in','out']){st[s].tax.forEach(f=>f.parts.forEach(x=>x.inv.forEach(i=>ms.push(i.ngay.slice(0,7)))));st[s].led.forEach(f=>f.parts.forEach(x=>x.lines.forEach(l=>ms.push(l.ngay.slice(0,7)))))}if(ms.length){const s=sugg(ms);setPer(s.k,s.v,s.y)}}
+ recalc()}
+document.addEventListener('change',e=>{const z=e.target.closest?.('[data-z]');if(z&&e.target.type==='file'){const[s,g]=z.dataset.z.split('|');addFiles(s,g,e.target.files);e.target.value=''}
+ if(e.target.dataset?.act==='kct'){inclK=e.target.checked;renderTK()}if(e.target.dataset?.h==='a')tkHead.a=e.target.value});
+document.addEventListener('dragover',e=>{if(e.target.closest?.('[data-z]'))e.preventDefault()});
+document.addEventListener('drop',e=>{const z=e.target.closest?.('[data-z]');if(z){e.preventDefault();const[s,g]=z.dataset.z.split('|');addFiles(s,g,e.dataTransfer.files)}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.closest('#par')){if(t.id==='kk'){const v=+$('#kv').value||1;fillKV();if(pk==='m'&&t.value==='q')$('#kv').value=Math.ceil(v/3);else if(pk==='q'&&t.value==='m')$('#kv').value=v*3-2;pk=t.value;userPer=true}if(t.id==='kv'||t.id==='ky')userPer=true;recalc();return}
+ if(t.dataset.q){vw[t.dataset.q].q=t.value;vw[t.dataset.q].x=null;tbl(t.dataset.q);return}
+ if(t.dataset.id){const v=num(t.value);if(t.value.trim()===''||v==null)delete ov[t.dataset.id];else ov[t.dataset.id]=/^\s*-/.test(t.value)?-Math.abs(v):v;updTK();const{v:V}=vals();const w=tkWarn(V);let el=$('#tkw');if(el&&!w.length&&!res.in.warns.length&&!res.out.warns.length)el.remove()}
+ if(t.dataset.h)tkHead[t.dataset.h]=t.value});
+document.addEventListener('focusout',e=>{const t=e.target;if(t.dataset?.id){const{v}=vals();t.value=v[t.dataset.id]?fmt(v[t.dataset.id]):'';updTK()}if(t.id==='thr'||t.id==='tol')t.value=fmt(num(t.value)||0)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,v=b.dataset.v||'';
+ if(a==='view'){const[s,so]=v.split('|');vw[s]={f:'Tất cả',q:so,x:so};tbl(s);$('#s-'+s).querySelector('[data-q]').value=so;$('#tb-'+s).scrollIntoView({block:'center'})}
+ else if(a==='per'){const[k,m,y]=v.split('|');userPer=true;setPer(k,m,y);recalc()}
+ else if(a==='chip'){const[s,f]=v.split('|');vw[s].f=f;tbl(s)}
+ else if(a==='clr'){const[s,g]=v.split('|');st[s][g]=[];err[s+g]=[];ign=false;recalc()}
+ else if(a==='ign'){ign=true;renderTK()}else if(a==='unign'){ign=false;renderTK()}
+ else if(a==='dl')dl();
+ else if(a==='copy'){const rs=vrows(v),tsv=[['Trạng thái','Số HĐ','Ngày','Đối tác','MST','Nguồn','Tổng thuế','Tổng sổ','Chênh','Cảnh báo'].join('\t'),...rs.map(r=>[r.s,r.so,r.ngay,r.ten,r.mst,r.src,r.a??'',r.b??'',r.a!=null&&r.b!=null?r.b-r.a:'',r.w].join('\t'))].join('\n');
+  const done=()=>{b.textContent='Đã sao chép ✓';setTimeout(()=>b.textContent='Sao chép bảng (dán vào Excel)',1500)},fb=()=>{const x=document.createElement('textarea');x.value=tsv;document.body.appendChild(x);x.select();try{document.execCommand('copy');done()}catch(_){}x.remove()};
+  navigator.clipboard?.writeText(tsv).then(done,fb)||fb()}});
+fillKV();setPer('q',4,2026);userPer=false;recalc();
+</script></body></html>
